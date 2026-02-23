@@ -40,3 +40,6 @@ dist/
 # Ignore all .pkl files (models, preprocessors, etc.)
 *.pkl
 
+# Ignore datasets with PII
+data/raw/house_data.csv
+data/processed/transformed.csv
